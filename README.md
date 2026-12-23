@@ -130,3 +130,7 @@ Each line of `/log.csv` is `timestamp,event,detail`. Events include `BOOT`, `TEM
 3. U. Kartoglu and H. Ames, "Ensuring quality and integrity of vaccines throughout the cold chain: the role of temperature monitoring," *Expert Review of Vaccines*, vol. 21, no. 6, pp. 799-810, 2022.
 4. ColdSync-1, project reference repository: https://github.com/Stanvi09/ColdSync-1
 5. Analog Devices, "DS18B20 Programmable Resolution 1-Wire Digital Thermometer," datasheet.
+
+Here is the chat link: 
+https://claude.ai/share/3a894968-8855-4377-8457-a83d7f1f8872
+
